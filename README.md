@@ -3,9 +3,15 @@
   <img src="assets/profile.png" width="100%" alt="Hi, I’m 枭钰钰 (@xiaoyuyu6420). AI integrations and developer tools. Go, Python, Rust and TypeScript.">
 </picture>
 
-I build integrations for AI coding tools. I’m open to paid work on model APIs, data sync and backup recovery.
+## Remote work
 
-独立开发者，专注模型接入、故障排查和备份恢复。
+**接远程开发小单，也接后续维护。** 模型接口报错、Python / Go 排错、重复同步、备份恢复，都可以先从一个能复现的问题做起。
+
+首单可以单独付费验收。动手前一起定好范围、费用和验收样例。比如同一批数据导入两次，第二次应新增 0 条。交付包括复现步骤、修复补丁和可重复运行的回归测试。
+
+**Open to paid remote projects and maintenance.** I debug model APIs, Python and Go services, data sync and recovery. We can start with one paid fix, agree on a test case up front, and check the result against the original failure.
+
+[Discuss a project · 公开留言](https://github.com/xiaoyuyu6420/xiaoyuyu6420/issues/new?title=%5BProject%5D%20&body=Public%20thread%20%C2%B7%20%E5%85%AC%E5%BC%80%E7%95%99%E8%A8%80%E3%80%82Please%20use%20a%20synthetic%20example.%20%E8%AF%B7%E4%BD%BF%E7%94%A8%E6%A8%A1%E6%8B%9F%E7%A4%BA%E4%BE%8B%EF%BC%8C%E4%B8%8D%E8%A6%81%E8%B4%B4%E5%AF%86%E9%92%A5%E3%80%81%E6%97%A5%E5%BF%97%E5%8E%9F%E6%96%87%E3%80%81%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E6%88%96%E7%A7%81%E4%BA%BA%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%E3%80%82%0A%0AProblem%20%2F%20%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%0A%0AExpected%20result%20%2F%20%E6%9C%9F%E6%9C%9B%E7%BB%93%E6%9E%9C%0A%0APublic%20project%20link%2C%20if%20any%20%2F%20%E5%85%AC%E5%BC%80%E9%A1%B9%E7%9B%AE%E9%93%BE%E6%8E%A5%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89%0A) — Share the symptom and expected result only. 请勿公开密钥、原始日志、客户资料或私人联系方式。
 
 ### [CC Switch](https://github.com/farion1231/cc-switch) · ZCode 接入与增量同步
 
